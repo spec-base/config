@@ -1,0 +1,19 @@
+{
+  "name": "@lihawhaw/biome-config",
+  "version": "1.0.0",
+  "description": "Shared Biome configuration for TypeScript projects",
+  "files": [
+    "biome.json"
+  ],
+  "exports": {
+    ".": "./biome.json",
+    "./biome": "./biome.json"
+  },
+  "peerDependencies": {
+    "@biomejs/biome": "^2.6.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lihawhaw/biome-config.git"
+  }
+}
