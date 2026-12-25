@@ -1,5 +1,5 @@
 {
-  "name": "@lihawhaw/biome-config",
+  "name": "@specbase/biome-config",
   "version": "1.0.0",
   "description": "Shared Biome configuration for TypeScript projects",
   "files": [
@@ -14,6 +14,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lihawhaw/biome-config.git"
+    "url": "git+https://github.com/spec-base/biome-config.git"
   }
 }
