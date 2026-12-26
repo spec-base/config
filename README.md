@@ -1,6 +1,6 @@
 # @specbase/biome-config
 
-三个 TypeScript 模板共用的 Biome 基础配置。使用两空格缩进、100 列行宽和尾逗号。YAML（`.yaml`、`.yml`）使用双引号，JavaScript、TypeScript、JSX 和 CSS 使用单引号。普通语句末尾不加分号。启用 Markdown 格式化、推荐检查和导入排序。
+三个 TypeScript 模板共用的 Biome 基础配置。React 的 `.jsx` 和 `.tsx` 使用 120 列行宽，其他文件使用 100 列。使用两空格缩进和尾逗号。YAML（`.yaml`、`.yml`）使用双引号，JavaScript、TypeScript、JSX 和 CSS 使用单引号。普通语句末尾不加分号。启用 Markdown 格式化、推荐检查和导入排序。
 
 ## 在项目中使用
 
