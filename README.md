@@ -1,13 +1,13 @@
 # @specbase/biome-config
 
-三个 TypeScript 模板共用的 Biome 基础配置。使用两空格缩进、80 列行宽、单引号和尾逗号。普通语句末尾不加分号。启用 Markdown 格式化、推荐检查和导入排序。
+三个 TypeScript 模板共用的 Biome 基础配置。使用两空格缩进、80 列行宽和尾逗号。YAML（`.yaml`、`.yml`）使用双引号，JavaScript、TypeScript、JSX 和 CSS 使用单引号。普通语句末尾不加分号。启用 Markdown 格式化、推荐检查和导入排序。
 
 ## 在项目中使用
 
 将此包作为开发依赖安装，项目自行安装兼容版本的 Biome。
 
 ```sh
-pnpm add -D -E @specbase/biome-config@1.0.1 @biomejs/biome@2.6.11
+pnpm add -D -E @specbase/biome-config@1.0.2 @biomejs/biome@2.6.11
 ```
 
 在项目根配置中引用共享规则。框架、生成目录和特定检查规则由项目自行维护。

@@ -18,7 +18,7 @@
   },
   "yaml": {
     "formatter": {
-      "quoteStyle": "single"
+      "quoteStyle": "double"
     }
   },
   "assist": {
