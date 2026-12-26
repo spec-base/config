@@ -1,6 +1,6 @@
 {
   "name": "@specbase/biome-config",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Shared Biome configuration for TypeScript projects",
   "files": [
     "biome.json"
