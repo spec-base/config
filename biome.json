@@ -50,9 +50,14 @@
   },
   "overrides": [
     {
-      "includes": ["**/*.jsx", "**/*.tsx"],
+      "includes": ["**/*.jsx", "**/*.tsx", "**/*.html", "**/*.htm"],
       "formatter": {
         "lineWidth": 120
+      },
+      "html": {
+        "formatter": {
+          "enabled": true
+        }
       }
     }
   ]
