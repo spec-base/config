@@ -4,7 +4,7 @@
 
 ## Biome
 
-React（`.jsx`、`.tsx`）和 HTML（`.html`、`.htm`）使用 120 列行宽，其他文件使用 100 列。使用两空格缩进和尾逗号。YAML（`.yaml`、`.yml`）使用双引号，JavaScript、TypeScript、JSX 和 CSS 使用单引号。箭头函数的参数始终使用圆括号，例如 `(item) => item.id`。普通语句末尾不加分号。启用 Markdown 格式化、推荐检查和导入排序。
+React（`.jsx`、`.tsx`）和 HTML（`.html`、`.htm`）使用 120 列行宽，其他文件使用 100 列。启用 HTML 实验性完整支持，并缩进内嵌的 script 和 style 内容。使用两空格缩进和尾逗号。YAML（`.yaml`、`.yml`）使用双引号，JavaScript、TypeScript、JSX 和 CSS 使用单引号。箭头函数的参数始终使用圆括号，例如 `(item) => item.id`。普通语句末尾不加分号。启用 Markdown 格式化、推荐检查和导入排序。
 
 ## 通用检查
 
@@ -21,7 +21,7 @@ React（`.jsx`、`.tsx`）和 HTML（`.html`、`.htm`）使用 120 列行宽，�
 将此包作为开发依赖安装，项目自行安装兼容版本的 Biome。
 
 ```sh
-pnpm add -D -E @specbase/config@1.1.0 @biomejs/biome@2.6.11
+pnpm add -D -E @specbase/config@1.2.0 @biomejs/biome@2.6.11
 ```
 
 在项目根配置中引用共享规则。框架、生成目录和特定检查规则由项目自行维护。
